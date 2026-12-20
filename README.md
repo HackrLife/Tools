@@ -18,7 +18,7 @@ Everything runs in your browser. No data leaves your device.
 
 These are not generic tools pulled from a textbook.
 
-After 15 years across growth, GTM, product, and demand generation roles at Google, SAP, Adobe, LinkedIn, and IBM, I built these tools for myself — to solve real problems on the job. They reflect how senior operators actually think about metrics, decisions, and execution, not how consultants present them in decks.
+After 15 years across growth, GTM, product, and demand generation roles in B2B software and cloud, I built these tools for myself — to solve real problems on the job. They reflect how senior operators actually think about metrics, decisions, and execution, not how consultants present them in decks.
 
 Every tool in this collection has been used in practice. The frameworks are the ones that held up under pressure. The calculators are built around the questions that actually get asked in the room.
 
